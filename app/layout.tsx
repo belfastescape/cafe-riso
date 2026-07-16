@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Anton, Hanken_Grotesk } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const anton = Anton({
@@ -29,6 +30,7 @@ export default function RootLayout({
     <html lang="en" className={`${anton.variable} ${hanken.variable}`}>
       <body className="antialiased font-[family-name:var(--font-hanken)] bg-[#f4eedd] text-[#141414]">
         {children}
+        <Analytics />
       </body>
     </html>
   );
